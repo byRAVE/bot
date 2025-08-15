@@ -1,0 +1,16 @@
+{
+    "name": "ic-bot",
+    "version": "1.0.0",
+    "main": "index.js",
+    "engines": {
+        "node": "18.x"
+    },
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@discordjs/voice": "^0.18.0",
+        "discord.js": "^14.15.3",
+        "node-fetch": "^2.7.0"
+    }
+}
